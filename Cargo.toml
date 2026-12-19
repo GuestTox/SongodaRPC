@@ -1,0 +1,16 @@
+[package]
+name = "SongodaRPC"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "SongodaRPC"
+path = "src/main.rs"
+
+[dependencies]
+discord-rich-presence = "0.2"
+sysinfo = "0.33"
+tray-icon = "0.28"
+windows-sys = { version = "0.59", features = ["Win32_UI_WindowsAndMessaging"] }
+reqwest = { version = "0.12", features = ["blocking"] }
+regex = "1"
